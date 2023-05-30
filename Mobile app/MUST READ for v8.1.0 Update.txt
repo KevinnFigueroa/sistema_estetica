@@ -1,0 +1,5 @@
+NOTICE FOR EXISTING USERS WHO ARE UPGRADING TO VERSION 8.1.0
+
+Please take backup of your exising code if you have modified your lot of code before updating to 8.1.0.
+
+We have corrected every screen in this update and improved performance of the app.
